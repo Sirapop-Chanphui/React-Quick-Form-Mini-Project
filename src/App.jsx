@@ -1,5 +1,4 @@
-import "./App.css";
-import Form from "./components/Form/Form";
+import FormContainer from "./components/FormContainers/Formcontainer";
 import Header from "./components/Header";
 
 function App() {
@@ -7,10 +6,11 @@ function App() {
     <main className="min-h-screen p-6 bg-linear-to-br from-slate-100 to-slate-200 flex items-center justify-center">
       <div className="rounded-lg w-full max-w-md shadow-lg">
         <Header />
-        <Form />
+        <FormContainer />
       </div>
     </main>
   );
 }
 
 export default App;
+
